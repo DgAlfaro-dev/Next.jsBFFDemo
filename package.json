@@ -1,0 +1,19 @@
+{
+  "name": "nextjs-bff-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:grpc": "pnpm --filter pokemon-grpc dev",
+    "dev:sc": "pnpm --filter server-components-bff dev",
+    "dev:trad": "pnpm --filter traditional-bff dev",
+    "dev:all": "concurrently \"pnpm dev:grpc\" \"pnpm dev:sc\" \"pnpm dev:trad\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.7.0",
+  "devDependencies": {
+    "grpc-tools": "^1.13.0"
+  }
+}

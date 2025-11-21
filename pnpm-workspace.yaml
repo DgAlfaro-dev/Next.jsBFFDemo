@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - services/*
+  - shared/*
+ignoredBuiltDependencies:
+  - protobufjs
+onlyBuiltDependencies:
+  - grpc-tools
